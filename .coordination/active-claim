@@ -1,4 +1,4 @@
-agent=none
-reason=
-expires_epoch=0
-expires=
+agent=windows
+reason=Sheets key price $4.99 text
+expires_epoch=1797745031
+expires=2026-12-20T05:37:11Z
