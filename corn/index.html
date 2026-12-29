@@ -18,12 +18,16 @@ h1 { font-size: 1.8em; line-height: 1.25; color: #1a5276; margin-bottom: 10px; }
 h2 { font-size: 1.25em; color: #1a5276; margin: 34px 0 8px; }
 p { margin-bottom: 12px; color: #34495e; }
 a { color: #21618c; }
-.where { background: #eaf2f8; border-left: 4px solid #1a5276; padding: 12px 14px; margin: 18px 0; }
+.where { overflow-wrap: break-word; background: #eaf2f8; border-left: 4px solid #1a5276; padding: 12px 14px; margin: 18px 0; }
 figure { margin: 22px 0; }
 figure img { display: block; width: 100%; height: auto; border: 1px solid #d5dbdf; }
 figcaption { font-size: 0.88em; color: #5d6d7e; margin-top: 6px; }
 .button { display: inline-block; background: #1a5276; color: #fff; font-weight: 600; text-decoration: none; padding: 14px 22px; border-radius: 6px; }
 .button:hover, .button:focus { background: #154360; }
+.free { border: 1px solid #d5dbdf; border-radius: 6px; padding: 14px 16px; margin: 20px 0 16px; }
+.free p { margin: 0; }
+.gift { display: inline-block; background: #fff; color: #1a5276; font-weight: 600; text-decoration: none; padding: 10px 18px; border: 1px solid #1a5276; border-radius: 6px; }
+.gift:hover, .gift:focus { background: #eaf2f8; }
 .under { font-size: 0.9em; color: #5d6d7e; margin-top: 8px; }
 ul, ol { padding-left: 24px; color: #34495e; }
 li { margin-bottom: 10px; }
@@ -36,7 +40,7 @@ footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid #e5e8eb; fon
   <h1>Free corn inventory system</h1>
   <p>One Excel book for each corn crop: contracts, every truckload, bins, field yields, settlements, money owed and crop insurance. You hand Claude the paperwork. It reads it, tells you what it will enter, and enters it when you say yes.</p>
 
-  <p class="where"><strong>The setup is done on a Windows computer.</strong> If you are reading this on a phone, open cropsettle.com/corn on that computer when you are ready.</p>
+  <p class="where"><strong>The setup is done on a Windows computer.</strong> If you are reading this on a phone, open https://cropsettle.com/corn on that computer when you are ready.</p>
 
   <figure>
     <a href="example-dashboard.png"><img src="example-dashboard.png" width="780" height="825" alt="The Dashboard tab of the example farm: bushels and dollars owed by each buyer, corn left in the bins, contracts and average price."></a>
@@ -45,6 +49,12 @@ footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid #e5e8eb; fon
 
   <p><a class="button" href="Set%20up%20my%20farm.zip" download="Set up my farm.zip">Download Set up my farm.zip</a></p>
   <p class="under">Free. About 0.7 MB. Updated December 29, 2026.</p>
+
+  <div class="free">
+    <p><strong>Really free.</strong> Not a trial, and nothing to sign up for with me. I built it for my own farm and I'm glad to share it. If it saves you some time and you'd like to send a gift, there's a button below. Either way, I'd like to hear how it works for you. <em>Doug&nbsp;Ham</em></p>
+  </div>
+  <p><a class="gift" href="https://paypal.me/CropSettle">Send a gift</a></p>
+  <p class="under">Free and provided as is. You use it at your own risk. Check it against your own records before you rely on it for a payment, taxes or an insurance claim.</p>
 
   <h2>What you need</h2>
   <ul>
@@ -70,10 +80,10 @@ footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid #e5e8eb; fon
   </ul>
 
   <h2>Passing it on</h2>
-  <p>Please do. Send people this link: <a href="https://cropsettle.com/corn">cropsettle.com/corn</a>. Do not send your own Farm Books folder. Your prices, buyers and papers are in it.</p>
+  <p>Please do. Send people this link: <a href="https://cropsettle.com/corn">https://cropsettle.com/corn</a>. Do not send your own Farm Books folder. Your prices, buyers and papers are in it.</p>
 
   <h2>Who made it</h2>
-  <p>Made by Doug Ham, who gives it away free. If it helps your farm and you would like to send a gift: <a href="https://paypal.me/CropSettle">paypal.me/CropSettle</a>. Questions or help: <a href="mailto:dham@cropsettle.com">dham@cropsettle.com</a></p>
+  <p>Made by Doug Ham. Questions or help: <a href="mailto:dham@cropsettle.com">dham@cropsettle.com</a></p>
 
   <footer>&copy; 2026 CropSettle LLC</footer>
 </main>
