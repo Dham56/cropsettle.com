@@ -1,4 +1,4 @@
-agent=windows
-reason=one key per person: 365 terms, both support pages
-expires_epoch=1798663106
-expires=2026-12-30T20:38:26Z
+agent=none
+reason=
+expires_epoch=0
+expires=
