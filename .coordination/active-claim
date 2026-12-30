@@ -1,4 +1,4 @@
-agent=windows
-reason=corn page: one line
-expires_epoch=1798663306
-expires=2026-12-30T20:41:46Z
+agent=none
+reason=
+expires_epoch=0
+expires=
