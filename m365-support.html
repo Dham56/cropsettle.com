@@ -83,6 +83,8 @@
         Hyperlinks</strong> button.
         Every cell whose text matches a file name in the folder becomes a hyperlink to that file;
         cells that already carry a link, and cells holding formulas, are left as they are.
+        If the folder holds more than 5,000 files, or folders more than 25 levels deep, nothing is changed and
+        the add-in says so.
         The report gives the totals, lists up to 200 of the linked cells by address, and counts
         the cells that had no matching file.</li>
     </ol>
@@ -100,16 +102,24 @@
     <h3>Some cells say "ambiguous".</h3>
     <p>With Partial match on, and in Repair, this means two or more files could be the right one and
     the add-in will not guess. Rename one of the files, or make the cell text more specific, and run
-    again. Cells that were linked are not affected. With exact matching (the default) a cell is never
-    reported as ambiguous: when two files share a name, the first one found is linked and the report
-    names the one that was not used &mdash; see the next question.</p>
+    again. Cells that were linked are not affected. When two files share one name, that is a different
+    message &mdash; see the next question.</p>
 
-    <h3>The report says a file name appears more than once.</h3>
-    <p>This is exact matching in Create Hyperlinks: when the same file name exists in two places in the
-    scanned folders (or as Report.pdf beside Report.docx), the first one found is used and the report
-    names the one that was not, so you can check it. If that is the wrong choice, rename one of the
-    files. Partial match does not keep that list &mdash; it links the best-scoring file or reports the
-    cell as ambiguous &mdash; and Repair refuses any name that exists more than once.</p>
+    <h3>It says "more than one file has that name" and did not link the cell.</h3>
+    <p>LinkSheet ignores the ending of a file name, so <code>Report.pdf</code> and <code>Report.docx</code> have
+    the same name, and so do two files called <code>36427.pdf</code> in two folders. It cannot know which one
+    the cell means, so it leaves the cell alone and lists every one of those files, with its folder, as a link you
+    can open. Then either choose a folder that holds only the one you want, or give the other file a different
+    name, and press Create Hyperlinks again; or link that cell yourself with <strong>Insert &rsaquo; Link</strong>.
+    A cell that already had a link keeps it, and is listed if its link opens one of those files. Versions of the
+    add-in before 30&nbsp;December 2026 linked the first file found, so check such cells in older workbooks.
+    Repair also refuses any name that exists more than once.</p>
+
+    <h3>Can Create link more than one sheet at a time?</h3>
+    <p>With a key, yes: tick <strong>Link several sheets</strong> under <strong>Options</strong> and choose the
+    sheets. Every visible sheet starts ticked; hidden sheets are never linked. Without a key, Create links the
+    sheet in view, and you can switch sheets and press it again. A protected sheet is left alone and named in
+    the result. Clear always works on the whole workbook, so untick sheets you do not want linked.</p>
 
     <h3>What does Repair Hyperlinks do?</h3>
     <p>When a workbook is moved from a PC to OneDrive, its hyperlinks still point at files or folders on
@@ -203,7 +213,7 @@
     Windows, File &rarr; Options &rarr; Trust Center &rarr; Trust Center Settings &rarr; Trusted Add-in
     Catalogs &rarr; tick <em>Next time Office starts, clear all previously-started web add-ins cache</em>,
     choose OK, then restart Excel; on an iPad, press <strong>Reload this pane</strong> in About.</p>
-    <p id="current-build">Current build: build 497cdd7 &middot; 2026-12-20 (UTC)</p>
+    <p id="current-build">Current build: build b836bc1 &middot; 2026-12-30 (UTC)</p>
 
     <h3>I have a key. Where do I enter it?</h3>
     <p>In the panel, paste the whole key (it starts with <code>LSM1.</code>) into the <strong>Key</strong>

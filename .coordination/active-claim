@@ -1,4 +1,4 @@
-agent=none
-reason=
-expires_epoch=0
-expires=
+agent=windows
+reason=365 support + privacy for build b836bc1
+expires_epoch=1798650250
+expires=2026-12-30T17:04:10Z
