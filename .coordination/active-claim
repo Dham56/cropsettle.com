@@ -1,4 +1,4 @@
-agent=windows
-reason=Email bullet on /corn
-expires_epoch=1798594879
-expires=2026-12-30T01:41:19Z
+agent=none
+reason=
+expires_epoch=0
+expires=
