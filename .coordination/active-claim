@@ -1,4 +1,4 @@
-agent=windows
-reason=corn page signature line
-expires_epoch=1798600124
-expires=2026-12-30T03:08:44Z
+agent=none
+reason=
+expires_epoch=0
+expires=
