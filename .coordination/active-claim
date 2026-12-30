@@ -1,4 +1,4 @@
-agent=windows
-reason=new opening on /corn, download box moved down
-expires_epoch=1798594215
-expires=2026-12-30T01:30:15Z
+agent=none
+reason=
+expires_epoch=0
+expires=
