@@ -26,7 +26,7 @@
 <body>
   <div class="hero">
     <h1>Privacy Policy — LinkSheet for Google Sheets</h1>
-    <p class="meta">Last updated: August 2, 2026 · CropSettle LLC</p>
+    <p class="meta">Last updated: December 30, 2026 · CropSettle LLC</p>
   </div>
 
   <div class="wrap">
@@ -36,13 +36,15 @@
 
     <h2>What the add-on accesses</h2>
     <ul>
-      <li><strong>The active spreadsheet</strong> — to read cell values and write the hyperlinks
-        you ask it to create (and remove them when you use Clear Hyperlinks). Scope:
+      <li><strong>The active spreadsheet</strong> — to read cell values, to write the hyperlinks you ask it to create,
+        to re-point links that no longer resolve when you use Repair Hyperlinks, and to remove them when you
+        use Clear Hyperlinks. Scope:
         <code>spreadsheets.currentonly</code> (only the spreadsheet you have open, not your other files).</li>
       <li><strong>Your Google Drive (read-only, metadata only)</strong> — to read the files in the
         folder you choose and obtain each file's shareable link so it can build the hyperlinks.
         Scope: <code>drive.metadata.readonly</code>. You pick the folder via the Google Picker; the
-        add-on reads only <strong>file names and links — never file contents</strong>, operates only
+        add-on reads only
+        <strong>file and folder names, links and the details needed to list a folder: Drive&rsquo;s own ID, the file type, whether it is in the trash and whether a folder can be opened. It never reads file contents</strong>. For the spreadsheet you have open it also reads when it was last changed. It operates only
         on the folder you select, and <strong>never modifies, deletes, or creates anything</strong>
         in your Drive.</li>
       <li><strong>The add-on's own sidebar</strong> — to display the LinkSheet panel inside
@@ -58,21 +60,20 @@
       <li>It does <strong>not</strong> copy, store, or transmit your spreadsheet, your files, or
         their contents to CropSettle LLC or any third party.</li>
       <li>It does <strong>not</strong> open, read, or use any files outside the folder you select
-        for a run, and it never reads file <em>contents</em> — only names and links.</li>
+        for a run, and it never reads file <em>contents</em>.</li>
       <li>It does <strong>not</strong> sell or share any personal data.</li>
       <li>It does <strong>not</strong> use your content for advertising or model training.</li>
     </ul>
 
     <h2>Processing &amp; retention</h2>
     <p>All processing happens within Google's environment during the moment you run the add-on.
-    The add-on keeps only minimal <strong>settings</strong> (e.g. your last-used options and, if you
-    enter one, a license key) in Google's per-user/script property storage. It retains
+    The add-on keeps only minimal <strong>settings</strong> (your last-used options, the last folder you chose, a count of how many free Repair runs you have used, and, if you enter one, a license key) in Google's per-user/script property storage. With the spreadsheet itself it keeps the list of links Repair could not fix (the cell and the old address), so it does not keep asking you about them. It retains
     <strong>no copy</strong> of your spreadsheet or file contents after a run completes.</p>
 
     <h2>Undo &amp; safety</h2>
     <p>The add-on does not create separate backup copies. Google Sheets' built-in
     <strong>version history</strong> (File → Version history) is the safety net — any run can be
-    rolled back there.</p>
+    rolled back there. Besides the hyperlinks, it changes only the dropdowns you ask it to restore. To check number cells it may add a hidden temporary sheet for a moment, and then deletes it.</p>
 
     <h2>Google API Services User Data Policy</h2>
     <p>LinkSheet for Google Sheets' use and transfer of information received from Google APIs adheres
