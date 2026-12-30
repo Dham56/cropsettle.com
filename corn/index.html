@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
 <title>Free Corn Inventory System</title>
-<meta name="description" content="It does your corn paperwork for you, from contract to final payment. It can find your contracts, tickets and settlements in your email and fill in the whole Excel book. All you do is look it over and say yes.">
+<meta name="description" content="It does your corn paperwork for you, from contract to final payment. No more typing it in by hand.">
 <meta property="og:title" content="Free Corn Inventory System">
-<meta property="og:description" content="It does your corn paperwork for you, from contract to final payment. It can find your contracts, tickets and settlements in your email and fill in the whole Excel book. All you do is look it over and say yes.">
+<meta property="og:description" content="It does your corn paperwork for you, from contract to final payment. No more typing it in by hand.">
 <meta property="og:url" content="https://cropsettle.com/corn/">
 <meta property="og:type" content="website">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: 'Segoe UI', -apple-system, Arial, sans-serif; font-size: 17px; color: #2c3e50; line-height: 1.6; background: #fff; }
-.wrap { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 40px 20px; }
 h1 { font-size: 1.8em; line-height: 1.25; color: #1a5276; margin-bottom: 10px; }
 h2 { font-size: 1.25em; color: #1a5276; margin: 34px 0 8px; }
 p { margin-bottom: 12px; color: #34495e; }
@@ -40,82 +40,68 @@ li { margin-bottom: 10px; }
 .ways li { margin-bottom: 6px; }
 .code { display: block; width: 130px; height: auto; margin-top: 8px; }
 footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid #e5e8eb; font-size: 0.85em; color: #6c757d; }
+.dl { display: block; margin: 12px 0 4px; }
+footer p { color: inherit; }
 </style>
 </head>
 <body>
 <main class="wrap">
   <h1>Free Corn Inventory System</h1>
   <p><strong>It does your corn paperwork for you, from contract to final payment. No more typing it in by hand.</strong></p>
-  <p>Most of us type every load into a spreadsheet, one row at a time. This can go through your email, find the contracts, tickets and settlements, and fill in the whole book for you. Got a folder full of PDFs or a stack of paper? Give it the whole pile at once. All you do is look it over and say yes.</p>
-  <figure>
-    <a href="example-loads.png"><img src="example-loads.png" width="780" height="252" alt="The Transaction Entry tab of the example farm: one row for each load, with its date, ticket, contract, settlement, bushels, buyer, moisture and field."></a>
-    <figcaption>This is what it fills in for you, one row for each load. Click any blue number in the book and the paper it came from opens. This is the example farm, so every name and number is made up.</figcaption>
+  <p>Most of us type every load into a spreadsheet, one row at a time. This can go through your email, a folder of PDFs or a stack of scanned papers, find the contracts, tickets and settlements, and fill in the whole workbook for you. All you do is look it over.</p>
+  <p>The workbook is free. You'll need a Windows computer with Excel, and a paid Claude plan, which is only $20 a month. It won't work on a Mac.</p>
+
+  <figure class="book">
+    <a href="example-loads.png"><img src="example-loads.png" width="1598" height="492" alt="One tab of the corn workbook, with one row for each load: date, vehicle ID, contract, price, settlement, bushels, broker, moisture and field"></a>
+    <figcaption>This is just one tab in the workbook, with one row for each load. Click any blue number in the workbook and the paper it came from opens. Other tabs keep track of your contracts, settlements, bins, yields and crop insurance. The names and numbers here are made up.</figcaption>
   </figure>
-  <p>It's a ready-made Excel book that works with Claude. Claude is an AI assistant, like ChatGPT, that can read your papers and do the typing.</p>
-  <p><strong>You'll need</strong> a Windows computer with Excel and a paid Claude plan, which is only $20 a month.</p>
-  <p>Just give Claude your contracts, BOLs, scale tickets, scale ticket reports, bin measurements, proofs of yield and settlements, whatever way is easiest:</p>
+
+  <h2>How it works</h2>
+  <p>It's a ready-made Excel workbook that works with Claude. Claude is an AI assistant, like ChatGPT, that reads your papers and does the typing.</p>
+  <p>These are the ways you can give Claude your paperwork:</p>
   <ul class="ways">
-    <li><strong>Email:</strong> connect your Gmail once, and it can look through your email and find them. With other email, just drag the papers in.</li>
-    <li><strong>PDFs:</strong> drag one in, or point it to a whole folder and let it sort them out.</li>
+    <li><strong>Email:</strong> connect your Gmail and it can find it for you.</li>
+    <li><strong>PDFs:</strong> drag one in, or point it to a whole folder.</li>
     <li><strong>Paper:</strong> scan it, or take a picture with your phone.</li>
     <li><strong>Just tell it:</strong> &ldquo;The adjuster measured Bin 2 at 8,100 bushels.&rdquo;</li>
   </ul>
-  <p>Claude reads it all and shows you what it found. If something doesn't make sense, it asks and you work it out together. When you say yes, it does all the entering.</p>
-  <p>Everything goes into one Excel book for each crop. Open it any time to see what you've hauled, what's left in the bins, what you still have to deliver, and who owes you money. It also keeps track of your yields and crop insurance.</p>
-  <p><strong>Your book and your papers are kept on your own computer, not on a website.</strong> I never see them. Claude does read what you give it over the internet, the same as any time you use Claude.</p>
-
-  <p class="where"><strong>The setup is done on a Windows computer.</strong> If you are reading this on a phone, open https://cropsettle.com/corn on that computer when you are ready.</p>
+  <p>If something doesn't make sense, it asks and you work it out together.</p>
+  <p>Everything goes into one workbook for each year's crop, kept on your own computer, not on a website. Open it any time to see what you've hauled, what's left in the bins, what you still have to deliver, and who owes you money.</p>
 
   <section class="inside">
-    <h2>What's in the download</h2>
-    <p>Claude by itself doesn't know how to keep corn books. This download gives it what it needs:</p>
+    <h2>What you get</h2>
+    <p><strong>I built this for my own farm and use it for my own corn.</strong> Claude by itself doesn't know how to keep corn books. With this download, it's like hiring somebody with 20 years of experience instead of somebody right out of high school. It gives Claude:</p>
     <ul>
-      <li><strong>The corn book.</strong> An Excel workbook with over 16,000 formulas already built in. It covers contracts, loads, bins, yields, settlements and crop insurance.</li>
-      <li><strong>The instructions.</strong> They teach Claude how to read each kind of paper and where it goes in the book.</li>
-      <li><strong>The programs that do the entering.</strong> They back up your book before each save, show you what will go in before it does, and watch for a load or contract that's already there.</li>
-      <li><strong>A made-up example farm,</strong> so you can see what it looks like in use.</li>
+      <li><strong>The corn workbook.</strong> All the tabs and formulas are already built.</li>
+      <li><strong>The instructions.</strong> How to read each kind of paper, and where it goes in the workbook.</li>
+      <li><strong>The programs that do the entering.</strong> They back up your workbook before each save and watch for a load or contract that's already there.</li>
+      <li><strong>A made-up example farm,</strong> already filled in, so you can see how it looks in use.</li>
     </ul>
-    <p>I built it for my own farm and use it for my own corn. Claude does the reading. This tells it what to do with what it read.</p>
+    <p>If you'd like one for soybeans, wheat or millet, let me know.</p>
   </section>
 
-  <p><a class="button" href="Set%20up%20my%20farm.zip" download="Set up my farm.zip">Download Set up my farm.zip</a></p>
-  <p class="under">Free. Includes the Excel book, the instructions and the programs. About 0.7 MB. Updated December 29, 2026.</p>
-
   <div class="free">
-    <p><strong>Really free.</strong> It's not a trial, and I don't ask for your name or a credit card. I built it for my own farm and I'm glad to share it. If it saves you some time and you'd like to send a gift, there's a button below. Either way, I'd like to hear how it works for you: <a href="mailto:dham@cropsettle.com">dham@cropsettle.com</a>. <em>Doug&nbsp;Ham</em></p>
+    <p><strong>Really free.</strong> It's not a trial, and I don't ask for your name or a credit card. Pass it on to anybody you like. If it saves you some time and you'd like to send a gift, there's a button at the bottom of the page. <em>Doug&nbsp;Ham</em></p>
   </div>
-  <p><a class="gift" href="https://paypal.me/CropSettle">Send a gift</a></p>
-  <p class="under">Free and provided as is. You use it at your own risk. Check it against your own records before you rely on it for a payment, taxes or an insurance claim.</p>
-
-  <h2>What you need</h2>
-  <ul>
-    <li>A Windows computer with Excel installed on it. A Mac, a phone, or Excel in a web browser will not work.</li>
-    <li>The <a href="https://claude.com/download">Claude app for Windows</a> and a paid Claude plan. You pay Anthropic for Claude. This download is free and works with it.</li>
-  </ul>
 
   <h2>Start</h2>
+  <p>Do this part on your Windows computer. If you're on your phone, don't download it there. Open https://cropsettle.com/corn on your computer when you're ready.</p>
   <ol>
-    <li>Open this page on that computer and download the file. Leave it zipped.</li>
-    <li>Open the Claude app. At the top left, click the &lt;/&gt; side of this button.
+    <li>Click this button. It puts a file named <strong>Set up my farm.zip</strong> in your Downloads. Leave it zipped.
+      <span class="dl"><a class="button" href="Set%20up%20my%20farm.zip" download="Set up my farm.zip">Download Corn Inventory System</a></span></li>
+    <li>Get the <a href="https://claude.com/download">Claude app for Windows</a> if you don't have it, open it, and sign in with your Claude plan. At the top left is a button that looks like this. Click the right side of it.
       <img class="code" src="code_button.png" width="320" height="136" alt="A button with two sides: chat bubbles on the left and the &lt;/&gt; symbol on the right."></li>
-    <li>Drag the zip into the typing box, type <strong>go</strong>, and send it.</li>
-    <li>It asks permission several times. If the plain line is about unzipping, Python, Excel or setting up your farm, click <strong>Allow once</strong>.</li>
+    <li>Drag the zip from your Downloads into the typing box, type <strong>go</strong>, and press Enter.</li>
+    <li>Claude will stop and ask permission several times. That's normal. If it's about unzipping, Excel, setting up your farm, or Python (a free program it runs on), click <strong>Allow once</strong>. If you're not sure, stop and email me.</li>
     <li>Answer its questions. Your acreage report, insurance schedule and contracts will save you typing.</li>
   </ol>
+  <p><strong>Need a hand?</strong> <a href="mailto:dham@cropsettle.com">dham@cropsettle.com</a></p>
 
-  <h2>Good to know</h2>
-  <ul>
-    <li>Check its work against your own records, above all the first few times. Claude can misread a ticket.</li>
-    <li>It's for corn right now. If you'd like one for soybeans, wheat or millet, let me know: <a href="mailto:dham@cropsettle.com">dham@cropsettle.com</a></li>
-  </ul>
-
-  <h2>Passing it on</h2>
-  <p>Please do. Send people this link: <a href="https://cropsettle.com/corn">https://cropsettle.com/corn</a>. Do not send your own Farm Books folder. Your prices, buyers and papers are in it.</p>
-
-  <h2>Who made it</h2>
-  <p>Made by Doug Ham. Questions or help: <a href="mailto:dham@cropsettle.com">dham@cropsettle.com</a></p>
-
-  <footer>&copy; 2026 CropSettle LLC. Made by Doug Ham. Free to use on your farm, change to fit, and pass along. Please don't sell it or take the name off.</footer>
+  <footer>
+    <p><a class="gift" href="https://paypal.me/CropSettle">Send a gift</a></p>
+    <p>I never see your workbook or your papers. Claude reads what you give it over the internet, the same as any time you use Claude. Claude can misread a ticket, so check it against your own records before you rely on it for a payment, taxes or an insurance claim. It is free and provided as is, and you use it at your own risk. To share it, send people the link, https://cropsettle.com/corn, not your own Farm Books folder. Your prices, buyers and papers are in it.</p>
+    <p>&copy; 2026 CropSettle LLC. Made by Doug Ham. Free to use on your farm, change to fit, and pass along. Please don't sell it or take the name off. Updated December 29, 2026.</p>
+  </footer>
 </main>
 </body>
 </html>
