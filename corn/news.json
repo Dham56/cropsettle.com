@@ -1,0 +1,67 @@
+{
+ "version": "2026.12.30",
+ "sha256": "7cc7e9d23b7d01b9ce1d1eafc9a4405813081a06f9d45a08337a93bd27c3ef4a",
+ "whats_new": [
+  {
+   "version": "2026.12.30",
+   "new": [
+    "A Payments tab: each check or deposit, and the name it was made out to. The Dashboard shows what each name was paid, by year.",
+    "The workbook grows with your farm. When a buyer, bin, field, insurance unit, contract, load or anything else doesn't fit, Claude adds the lines for it.",
+    "This way of updating: drop the newest download into Claude and say \"update my farm\". What you have entered stays as it is.",
+    "Ask Claude \"is there a newer version?\" whenever you like. It tells you what was done and what fits your farm. It never looks unless you ask."
+   ],
+   "notes": [
+    {
+     "what": "Payments tab: one line for each check or deposit, with the day it came, the name on it and the settlements it paid.",
+     "who": "Any farm. Most useful when checks are made out to more than one name.",
+     "touches": "Adds a tab, lines at the bottom of the Dashboard and new Instructions. Nothing entered moves."
+    },
+    {
+     "what": "The programs add lines or columns when something does not fit.",
+     "who": "A farm with more than 5 buyers, 30 bins, 40 corn fields, 40 insurance units or 68 contracts, or close to it. A smaller farm sees no difference.",
+     "touches": "Nothing until something does not fit. Then rows or columns are added on several tabs, so a report the farm made that names fixed rows has to be looked at."
+    },
+    {
+     "what": "A settlement can no longer be written over a load that has no ticket number, and the same goes for a contract or field line that is only partly filled in.",
+     "who": "Any farm that types some lines by hand.",
+     "touches": "enter_ss.py, enter_bols.py, enter_binm.py, enter_contract.py, fields_book.py, farm_setup.py."
+    },
+    {
+     "what": "A load marked for one contract and then paid on others is stopped and asked about. Before, its bushels could be counted twice.",
+     "who": "Any farm that writes a contract number on a load before it is settled.",
+     "touches": "settle_guard.py."
+    },
+    {
+     "what": "Bushels another crop year put on a contract are matched by buyer as well as contract number.",
+     "who": "A farm with two buyers that number contracts alike, and contracts filled from two crop years.",
+     "touches": "enter_ss.py."
+    },
+    {
+     "what": "Updating a farm, undoing an update, and asking whether there is a newer version. Nothing is looked up unless the farmer asks.",
+     "who": "Any farm.",
+     "touches": "update_farm.py, get_update.py, CLAUDE.md, the permission list in .claude/settings.json."
+    }
+   ]
+  },
+  {
+   "version": "2026.12.29",
+   "new": [
+    "A load entered by mistake, or turned away by the buyer, can be taken back out.",
+    "When a buyer sends a corrected settlement or corrected weights, the new figures take the place of the old ones.",
+    "Only what the last trial run showed can be saved."
+   ],
+   "notes": [
+    {
+     "what": "Taking a load back out, corrected settlements and corrected weights.",
+     "who": "Any farm.",
+     "touches": "enter_takeout.py, enter_ss.py, enter_poy.py."
+    },
+    {
+     "what": "Saving only what the last trial run showed.",
+     "who": "Any farm.",
+     "touches": "trial_run.py, save_to_book.py."
+    }
+   ]
+  }
+ ]
+}
