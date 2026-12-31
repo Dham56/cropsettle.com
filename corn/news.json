@@ -1,7 +1,55 @@
 {
- "version": "2026.12.30",
- "sha256": "7cc7e9d23b7d01b9ce1d1eafc9a4405813081a06f9d45a08337a93bd27c3ef4a",
+ "version": "2026.12.31",
+ "sha256": "d407a1cab15990d4b90625ddc0b74a86ae621a36691c13f1dbc227f61a63836f",
  "whats_new": [
+  {
+   "version": "2026.12.31",
+   "new": [
+    "New Dashboard: what you made, hauled, have left and are owed, each buyer on one line, and two charts.",
+    "New Insurance, Bins and Payments tabs with the answers at the top. The bins have a tab of their own, and each field's production, loads and moisture are on the Fields tab.",
+    "SS is now called Settlements. The Integrity Check says in plain words what each line checks and where to look.",
+    "The Dashboard counts a check that pays only part of a settlement. New checks catch a ticket entered twice, a wrong year, a misspelled bin, and a buyer that is not on your list.",
+    "The example farm opens on a front page: the big numbers, charts of the bins, fields, contracts and money, and a way into every tab.",
+    "On the Payments tab only the heading \"Paid to\" is green now, like the headings on the other tabs."
+   ],
+   "notes": [
+    {
+     "what": "New pages in front: Dashboard, Insurance, Bins, Payments, and SS is now Settlements. The figuring behind them is the same.",
+     "who": "Every farm. New workbooks have them. A workbook you already have keeps its old pages unless you want the new ones: new_look.py makes a copy with them to look at first.",
+     "touches": "Programs find a tab in either kind of workbook. Your own workbook is not changed by the update."
+    },
+    {
+     "what": "A check for part of a settlement now comes off what you are owed, for the amount of the check. Before, nothing came off until the settlement was marked paid.",
+     "who": "Anyone whose buyer pays a settlement with more than one check.",
+     "touches": "The new Dashboard, and last year's money shown on this year's Dashboard. A payment entered in last year's workbook now updates this year's too."
+    },
+    {
+     "what": "Two buyers can use the same ticket number. A load split over two contracts goes under its own buyer's line, and a contract that replaces another must be from the same buyer.",
+     "who": "Anyone who sells to more than one buyer.",
+     "touches": "The programs that enter settlements and contracts. Nothing already in your workbook is changed."
+    },
+    {
+     "what": "Five more lines on the Integrity Check: the buyer on every load and contract, settlement bushels and dollars, payments, loads that look mistyped, and settlements typed below the last line.",
+     "who": "Every farm.",
+     "touches": "Workbooks with the new pages. They only point things out; they change nothing."
+    },
+    {
+     "what": "Contract and settlement numbers are kept as text. One typed by hand used to go in as a number, match nothing, and leave its load with no price.",
+     "who": "Anyone who types loads or contracts by hand.",
+     "touches": "New workbooks, and one given the new pages."
+    },
+    {
+     "what": "The example farm has a new front page, and one of its settlements is paid with two checks to two names.",
+     "who": "Anyone who wants to look around or show it to somebody.",
+     "touches": "The example only. Nothing in your own workbook."
+    },
+    {
+     "what": "Payments tab: the names under \"Paid to\" are no longer filled in green. Type new names there the same as before.",
+     "who": "Looks only.",
+     "touches": "New workbooks. One you already have keeps its colors and works the same."
+    }
+   ]
+  },
   {
    "version": "2026.12.30",
    "new": [
