@@ -1,4 +1,4 @@
-agent=windows
-reason=corn page kit 2027.01.01
-expires_epoch=1798811479
-expires=2027-01-01T13:51:19Z
+agent=none
+reason=
+expires_epoch=0
+expires=
