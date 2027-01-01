@@ -43,6 +43,14 @@ footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid #e5e8eb; fon
 .dl { display: block; margin: 12px 0 4px; }
 footer p { color: inherit; }
 .free p + p { margin-top: 12px; }
+.pile { background: #eaf2f8; border-left: 4px solid #1a5276; padding: 14px 18px; margin: 20px 0; }
+.pile h2 { margin-top: 0; }
+.pile p { margin-bottom: 0; }
+.two { display: flex; flex-wrap: wrap; gap: 16px; }
+.two > div { flex: 1 1 300px; border: 1px solid #d5dbdf; border-radius: 6px; padding: 16px 18px; display: flex; flex-direction: column; justify-content: space-between; }
+.two p:last-child { margin-bottom: 4px; }
+.button.plain { background: #fff; color: #1a5276; border: 1px solid #1a5276; }
+.button.plain:hover, .button.plain:focus { background: #eaf2f8; }
 </style>
 </head>
 <body>
@@ -50,21 +58,31 @@ footer p { color: inherit; }
   <h1>Free Corn Inventory System</h1>
   <p><strong>It does your corn paperwork for you, from contract to final payment. No more typing it in by hand.</strong></p>
   <p>Most of us type every load into a spreadsheet, one row at a time. In contrast, this can go through your email, a folder of PDFs or a stack of scanned papers, find the contracts, tickets and settlements, and fill in the whole workbook for you. All you do is look it over.</p>
-  <p>The workbook is free. You'll need a Windows computer with Excel, and a paid Claude plan, which is only $20 a month. It won't work on a Mac.</p>
+
+  <div class="pile">
+    <h2>Your elevator has a website, and you still have a pile of tickets</h2>
+    <p>Sites like Bushel and CHS show you what the elevator entered. That list can't tell you about a load they missed. Scan your tickets into Claude. Then give it the elevator's list, or sign in to their website and let Claude get it. Claude matches them up and shows you what's missing or different. You look at a short list instead of the whole pile.</p>
+  </div>
+
+  <h2>Two ways to use it</h2>
+  <div class="two">
+    <div><p><strong>With Claude</strong><br>It reads your papers and does the typing. The workbooks are free, and a paid Claude plan is only $20 a month. You need a Windows computer with Excel. It won't work on a Mac.</p><p><a class="button" href="#start">How to start</a></p></div>
+    <div><p><strong>Just the workbooks</strong><br>Free, and all you need is Excel. You type in your loads, contracts and settlements, and the workbook does the figuring. You can add Claude later and keep everything you've typed.</p><p><a class="button plain" href="Just%20the%20workbooks.zip" download="Just the workbooks.zip">Download just the workbooks</a></p></div>
+  </div>
 
   <figure class="book">
     <a href="example-loads.png"><img src="example-loads.png" width="1598" height="403" alt="One tab of the corn workbook, with one row for each load: date, ticket, contract, price, settlement, bushels, buyer, moisture and field"></a>
     <figcaption>This is just one tab in the workbook, with one row for each load. Click any blue number in the workbook and the paper it came from opens. Other tabs keep track of your contracts, settlements, bins, yields and crop insurance. The names and numbers here are made up.</figcaption>
   </figure>
 
-  <h2>How it works</h2>
+  <h2>How it works with Claude</h2>
   <p>You get ready-made Excel workbooks for corn, wheat and proso millet that work with Claude. Claude is an AI assistant, like ChatGPT, that reads your papers and does the typing.</p>
   <p>These are the ways you can give Claude your paperwork:</p>
   <ul class="ways">
     <li><strong>Email:</strong> connect your Gmail and it can find it for you.</li>
     <li><strong>PDFs:</strong> drag one in, or point it to a whole folder.</li>
     <li><strong>Paper:</strong> scan it, or take a picture with your phone. It can read most handwriting, like a field name or bin number written on a ticket.</li>
-    <li><strong>Your elevator's website:</strong> the CHS and Bushel sites list your tickets, contracts and settlements. Scan your tickets first, since the field is on them. Then you sign in and download the list, and Claude uses it to check the weights, fill in what's blank and point out a ticket that's missing. Never give Claude your password. What you can download depends on your elevator.</li>
+    <li><strong>Your elevator's website:</strong> scan your tickets first, since the field is on them. Then sign in yourself, and download their list or let Claude get it. Claude checks one against the other and fills in what's blank. Never give Claude your password. What you can download depends on your elevator.</li>
     <li><strong>Just tell it:</strong> &ldquo;The adjuster measured Bin 2 at 8,100 bushels.&rdquo;</li>
   </ul>
   <p>If something doesn't make sense, Claude asks and you work it out together.</p>
@@ -82,7 +100,7 @@ footer p { color: inherit; }
     <p>If you'd like one for soybeans or milo, let me know.</p>
   </section>
 
-  <h2>Start</h2>
+  <h2 id="start">Start with Claude</h2>
   <p>Do this part on your Windows computer. If you're on your phone, don't download it there. Open https://cropsettle.com/corn on your computer when you're ready.</p>
   <ol>
     <li>Click this button. It puts a file named <strong>Set up my farm.zip</strong> in your Downloads. Leave it zipped.
@@ -93,7 +111,7 @@ footer p { color: inherit; }
     <li>Claude will stop and ask permission several times. That's normal. If it's about unzipping, Excel, setting up your farm, or Python (a free program it runs on), click <strong>Allow once</strong>. If you're not sure, stop and email me.</li>
     <li>Answer its questions. Your acreage report, insurance schedule and contracts will save you typing.</li>
   </ol>
-  <p><strong>Already using it?</strong> To get the newest version, download it again with the same button, drag the zip into the typing box, and type <strong>update my farm</strong> instead of go. What you've entered stays as it is. After that, just ask Claude &ldquo;is there a newer version?&rdquo; It never looks unless you ask. New on January 1, 2027: workbooks for wheat and proso millet, a one-page summary of the whole farm, and a way to check your tickets against your elevator's website. A workbook you already have keeps its old tabs unless you ask Claude for the new ones.</p>
+  <p><strong>Already using it?</strong> To get the newest version, download it again with the same button, drag the zip into the typing box, and type <strong>update my farm</strong> instead of go. What you've entered stays as it is. After that, just ask Claude &ldquo;is there a newer version?&rdquo; It never looks unless you ask. New on January 1, 2027: workbooks for wheat and proso millet, a one-page summary of the whole farm, a way to check your tickets against your elevator's website, a settlement and its payment entered together, and pages that print only as far as your last load. A workbook you already have keeps its old tabs unless you ask Claude for the new ones.</p>
   <p><strong>Want to know when there&rsquo;s a new version?</strong> Email me at <a href="mailto:dham@cropsettle.com?subject=Put%20me%20on%20the%20list">dham@cropsettle.com</a> and I&rsquo;ll put you on the list. That&rsquo;s all I&rsquo;ll use it for.</p>
   <p><strong>Need a hand?</strong> Email me at <a href="mailto:dham@cropsettle.com">dham@cropsettle.com</a>.<br><em>Doug&nbsp;Ham</em></p>
 
@@ -106,7 +124,7 @@ footer p { color: inherit; }
 
   <footer>
     <p>I never see your workbook or your papers. Claude reads what you give it over the internet, the same as any time you use Claude. Claude can misread a ticket, so check it against your own records before you rely on it for a payment, taxes or an insurance claim. It is free and provided as is, and you use it at your own risk.</p>
-    <p>&copy; 2026 CropSettle LLC. Made by Doug Ham. Free to use on your farm, change to fit, and pass along. Please don't sell it or take the name off. Updated January 1, 2027.</p>
+    <p>&copy; 2026-2027 CropSettle LLC. Made by Doug Ham. Free to use on your farm, change to fit, and pass along. Please don't sell it or take the name off. Updated January 1, 2027.</p>
   </footer>
 </main>
 </body>

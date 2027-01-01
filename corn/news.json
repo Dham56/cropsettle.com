@@ -1,7 +1,67 @@
 {
- "version": "2027.01.01",
- "sha256": "ba0efa7334c2cc379f225368a1c761d1c666a4196524439de576bd8319e529f0",
+ "version": "2027.01.02",
+ "sha256": "090139ef329e2e4cb2874efa053b9fd153c13f1fef5d888b5d4617fd3fa157c5",
  "whats_new": [
+  {
+   "version": "2027.01.02",
+   "new": [
+    "Ask what needs doing and get one short list: money that is late, loads not weighed, contracts past their month, papers missing.",
+    "A sheet for the insurance adjuster or a landlord: every load off a field, with the papers behind it, as one PDF.",
+    "See where a crop insurance claim stands: each unit against its guarantee, what has been paid, and the dates for a corn claim.",
+    "Put a copy of the whole farm on a USB stick or in a folder you choose. Nothing is copied unless you ask.",
+    "Transaction Entry and Settlements print down to your last line and no further, and any tab can be made a PDF for the banker or your phone.",
+    "A settlement and its payment go in together when the money is already in the bank.",
+    "Sign in to your elevator's website yourself, and Claude can download the ticket list for you, if it has a browser on your computer and you say yes.",
+    "The workbooks can be filled in by typing, with no Claude. If you started that way, Claude picks up the same workbook."
+   ],
+   "notes": [
+    {
+     "what": "Programs that only read: what needs doing, papers that are missing or not entered, insurance by unit, and a report of each field's loads with its papers.",
+     "who": "Everybody, and above all a farm with an insurance claim or a landlord.",
+     "touches": "Nothing in your workbooks. The reports go in a new folder named Reports."
+    },
+    {
+     "what": "Printing that stops at the last line. Before, those two tabs ran to many empty pages.",
+     "who": "Anyone who prints.",
+     "touches": "A workbook with the newer pages gets it with this update: one cell at the top of Transaction Entry and of Settlements, blank unless printing would stop too soon. Every other cell is compared first and stays the same. A workbook with the older pages is left as it is."
+    },
+    {
+     "what": "A copy off this computer, to a USB stick or a folder you name.",
+     "who": "Everybody. The backups kept so far are on the same computer.",
+     "touches": "It adds files where you say and deletes nothing. It runs only when you ask."
+    },
+    {
+     "what": "A settlement and its payments in one save. If the money does not add up, neither goes in.",
+     "who": "Farms that are often paid the day the settlement comes, or that enter old settlements.",
+     "touches": "The program that enters settlements. Entering the payment later works as it did."
+    },
+    {
+     "what": "Claude can get the lists off your elevator's website after you have signed in. Before, you had to download them. It never asks for your password, and it only looks and downloads.",
+     "who": "Farms whose elevator has a website, such as the CHS and Bushel sites, and whose Claude has a browser it can use. You can still download them yourself.",
+     "touches": "Nothing by itself. It goes to a website only when you ask."
+    },
+    {
+     "what": "New blank workbooks that can be filled in by hand: the crop year, the checkoff, and money owed from older crops are typed on the Drop Lists tab. The Dashboard has room for 12 buyers.",
+     "who": "The next workbook you start.",
+     "touches": "Nothing in the workbooks you have."
+    },
+    {
+     "what": "On tabs whose headings stay put, such as Fields, the headings could show twice. They no longer do.",
+     "who": "Everybody.",
+     "touches": "Where a tab opens, not what is on it. The newer workbooks get this with the update."
+    },
+    {
+     "what": "A new look for the Farm Summary, with the farm's four totals on top, and a Look Around page in the wheat and proso examples.",
+     "who": "Farms with more than one crop, and anyone who wants to look first.",
+     "touches": "Only that page, the next time it is made, and the example."
+    },
+    {
+     "what": "Bushels an acre on the Farm Summary counts all of a crop's acres when a load's ticket did not name its field. It read too high before.",
+     "who": "Farms with a Farm Summary and some loads with no field.",
+     "touches": "Only that page, the next time it is made."
+    }
+   ]
+  },
   {
    "version": "2027.01.01",
    "new": [
