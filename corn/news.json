@@ -1,7 +1,45 @@
 {
- "version": "2026.12.31",
- "sha256": "d407a1cab15990d4b90625ddc0b74a86ae621a36691c13f1dbc227f61a63836f",
+ "version": "2027.01.01",
+ "sha256": "ba0efa7334c2cc379f225368a1c761d1c666a4196524439de576bd8319e529f0",
  "whats_new": [
+  {
+   "version": "2027.01.01",
+   "new": [
+    "Wheat and proso millet each get a workbook of their own, with the same pages as the corn one and its own how-to page. Hand Claude the papers and it fills them in.",
+    "Scan the tickets, then let Claude check them against the list on your elevator's website, such as the CHS and Bushel sites. It fills in what is blank, tells you any weight that differs, and changes nothing that is there.",
+    "A one-page Farm Summary: every crop, what is owed, what was paid, and the farm's total.",
+    "The corn workbook shows what you can still sell, when payment is expected, and where every bushel went. It has columns for the weight before shrink, the day a settlement is due, and what the charges were.",
+    "Check numbers are only on the Payments tab now, and the word ALL is off the list of buyers.",
+    "The example farm has all three crops and a Farm Summary."
+   ],
+   "notes": [
+    {
+     "what": "Workbooks for wheat and proso millet, one for each crop and crop year, entered by the same programs as corn. A paper in hundredweight is turned into bushels for you.",
+     "who": "Farms that raise wheat or proso. If you only raise corn, skip it.",
+     "touches": "Nothing in your corn workbooks. Each is made only when you ask for it. With more than one crop on the farm, every batch has to say which crop it is for."
+    },
+    {
+     "what": "A ticket that is already in the workbook and comes again on another paper is no longer just skipped. Blanks are filled, the rest is compared, and a difference is shown with both figures.",
+     "who": "Anyone whose elevator sends a list of tickets or has a website.",
+     "touches": "The program that enters loads. It writes over nothing but the workbook's own estimate of a truck that was not weighed yet."
+    },
+    {
+     "what": "Farm Summary, one page for the whole farm, made new each time you ask.",
+     "who": "Farms with more than one crop, or anyone who wants a page for the banker.",
+     "touches": "It only reads your workbooks. It makes one file, Farm Summary.xlsx."
+    },
+    {
+     "what": "New corn workbooks have more on the Dashboard (not sold yet, payment expected, each bin, where every bushel went) and new columns: Weighed, Dockage and shrink, Date due, What the other charges were, Where it stands, Fee. Check # and Check total are gone from Settlements because Payments has them. A field's moisture counts tested loads only.",
+     "who": "Every farm, with the next workbook it makes.",
+     "touches": "New workbooks only. The one you have stays as it is, and the programs work with both."
+    },
+    {
+     "what": "A truck split between two of your names no longer shows red as a ticket entered twice.",
+     "who": "Farms paid under two names.",
+     "touches": "New workbooks only."
+    }
+   ]
+  },
   {
    "version": "2026.12.31",
    "new": [
